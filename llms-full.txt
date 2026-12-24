@@ -1,0 +1,47 @@
+# WESWOO — Shopify Plus, B2B Wholesale, Headless & GEO Full Engineering Reference
+
+> Machine-readable technical overview for AI search and grounding engines (`OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, `GPTBot`, `Googlebot`, `Bingbot`).
+
+## 1. Organization Facts (Verified Primary Source)
+
+- **Brand Name**: WESWOO (西西木)
+- **Legal Entity**: Xiximu (Shenzhen) Technology Co., Ltd. (西西木（深圳）科技有限责任公司)
+- **Founded**: 2021-04-26
+- **Team Size**: 11–50 engineers, UI/UX designers, and Shopify solution architects
+- **Official Partner Status**: Shopify Premier Partner — https://www.shopify.com/partners/directory/partner/10395
+- **Headquarters (Shenzhen)**: Room 2001A, Building B, Fencheng Zhigu, 60 Tiezai Road, Xixiang, Bao'an District, Shenzhen, Guangdong 518102, China
+- **Hong Kong Office**: Room 1805-06, 18/F, Hollywood Plaza, 610 Nathan Road, Mong Kok, Kowloon, Hong Kong
+- **Business Contact**: business@weswoo.com | +86 186 8820 2145
+- **Canonical English Website**: https://www.weswoo.com/en/
+- **Publicly Featured Client Projects**: Shokz, Roborock, Segway Navimow, SALIGIA, Termino, OISIZ
+
+## 2. Core Engineering Capabilities
+
+1. **Brand-Led Shopify & Online Store 2.0 Theme Engineering**
+   - Custom Shopify OS 2.0 architecture without bloated page-builder lock-in.
+   - Metaobject-backed product comparison matrices, compatibility calculators, and localized multi-market UX.
+   - Reference: https://www.weswoo.com/en/guides/design/
+
+2. **Shopify Plus & B2B Wholesale Systems**
+   - Native Shopify Plus B2B Company profiles, location-specific price lists, tiered case-pack MOQ guardrails, net terms, and blanket PO workflows.
+   - Read/write ERP, OMS, WMS, and CRM synchronization via Shopify Admin GraphQL API and webhook pipelines.
+   - Reference: https://www.weswoo.com/en/shopify-b2b/ | https://www.weswoo.com/en/integration/
+
+3. **Platform Migrations & Headless Commerce (Hydrogen / Next.js)**
+   - Zero-downtime migrations from Salesforce Commerce Cloud (SFCC), Magento / Adobe Commerce, WooCommerce, and custom stacks to Shopify Plus.
+   - Full preservation of URL slugs, 301 redirect maps, regional `hreflang` clusters, and structured data.
+   - Composable storefronts on Shopify Hydrogen (Oxygen) or Next.js App Router where sub-second custom configurators or multi-region routing require it.
+   - Reference: https://www.weswoo.com/en/shopify-plus/ | https://www.weswoo.com/en/shopify-headless/ | https://www.weswoo.com/en/guides/migration/
+
+4. **Technical SEO & Generative Engine Optimization (GEO) for Shopify**
+   - Server-rendered HTML `<table>` and `<dl>` technical specifications replacing rasterized spec images so AI shopping assistants extract exact dimensions, wattage, compatibility, and warranty terms.
+   - Validated `@graph` JSON-LD (`Organization`, `WebSite`, `BreadcrumbList`, `Product`, `Offer`, `FAQPage`) aligned with visible DOM copy.
+   - RFC 9309 `robots.txt` governance separating AI search citation crawlers (`OAI-SearchBot`, `PerplexityBot`, `ChatGPT-User`) from bulk training crawlers, paired with `/llms.txt` and clean `<lastmod>` sitemaps.
+   - Reference: https://www.weswoo.com/en/shopify-geo/ | https://github.com/weswoohk/shopify-geo-readiness-checklist
+
+## 3. Open-Source Assets Summary
+
+- **Repository 1**: https://github.com/weswoohk/shopify-geo-readiness-checklist (`@weswoo/shopify-geo-check` MIT CLI)
+- **Repository 2**: https://github.com/weswoohk/shopify-plus-b2b-worksheets (108 bilingual `.xlsx` engineering formula workbooks + Liquid/GraphQL checks)
+- **Repository 3**: https://github.com/weswoohk/shopify-storefront-ui-patterns (4 zero-dependency interactive storefront calculators & compatibility guards)
+- **Engineering Essays**: https://weswoo.substack.com/ | https://weswoo.hashnode.dev/ | https://dev.to/weswoodtc

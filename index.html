@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WESWOO Open-Source Engineering — Shopify Plus, B2B, Headless &amp; GEO</title>
+  <meta name="description" content="Open-source Shopify &amp; Shopify Plus engineering workbooks, Liquid storefront guardrails, and GEO readiness CLI maintained by WESWOO (Official Shopify Premier Partner #10395).">
+  <link rel="canonical" href="https://weswoohk.github.io/">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://weswoohk.github.io/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WESWOO Open-Source Engineering — Shopify Plus, B2B, Headless &amp; GEO">
+  <meta property="og:description" content="108 Shopify Plus B2B Excel formula workbooks, zero-dependency Liquid UI guardrails, and RFC 9309 GEO readiness CLI by WESWOO (Shopify Premier Partner #10395).">
+  <meta property="og:url" content="https://weswoohk.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.weswoo.com/#organization",
+        "name": "WESWOO",
+        "legalName": "Xiximu (Shenzhen) Technology Co., Ltd.",
+        "alternateName": "西西木",
+        "url": "https://www.weswoo.com/en/",
+        "foundingDate": "2021-04-26",
+        "email": "business@weswoo.com",
+        "description": "Shenzhen-based Shopify & Shopify Plus design and development team delivering brand-led storefront design, custom Online Store 2.0 themes, B2B wholesale systems, Hydrogen headless storefronts, store migrations, and technical SEO/GEO integrations.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Room 2001A, Building B, Fencheng Zhigu, 60 Tiezai Road, Xixiang, Baoan District",
+          "addressLocality": "Shenzhen",
+          "addressRegion": "Guangdong",
+          "postalCode": "518102",
+          "addressCountry": "CN"
+        },
+        "sameAs": [
+          "https://www.weswoo.com/en/",
+          "https://www.shopify.com/partners/directory/partner/10395",
+          "https://github.com/weswoohk",
+          "https://www.linkedin.com/company/weswoo/",
+          "https://x.com/WESWOODTC",
+          "https://weswoo.substack.com/",
+          "https://weswoo.hashnode.dev/",
+          "https://dev.to/weswoodtc"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://weswoohk.github.io/#website",
+        "name": "WESWOO Open-Source Shopify Engineering Hub",
+        "url": "https://weswoohk.github.io/",
+        "publisher": { "@id": "https://www.weswoo.com/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ItemList",
+        "name": "WESWOO Open-Source Shopify & GEO Engineering Repositories",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "@weswoo/shopify-geo-check",
+              "codeRepository": "https://github.com/weswoohk/shopify-geo-readiness-checklist",
+              "programmingLanguage": "JavaScript",
+              "runtimePlatform": "Node.js 18+",
+              "license": "https://opensource.org/licenses/MIT",
+              "description": "Zero-dependency CLI and ESM library auditing Shopify storefronts for OAI-SearchBot, PerplexityBot, Googlebot, JSON-LD Product/Offer integrity, and llms.txt."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Shopify Plus B2B & High-Ticket DTC Engineering Worksheets",
+              "codeRepository": "https://github.com/weswoohk/shopify-plus-b2b-worksheets",
+              "programmingLanguage": "Liquid, GraphQL",
+              "license": "https://opensource.org/licenses/MIT",
+              "description": "108 bilingual Excel formula workbooks, 40 B2B pricing/MOQ calculators, OS 2.0 Liquid guardrails, and read-only Admin GraphQL diagnostics."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Shopify Storefront UI Patterns",
+              "codeRepository": "https://github.com/weswoohk/shopify-storefront-ui-patterns",
+              "programmingLanguage": "HTML, CSS, JavaScript, Liquid",
+              "license": "https://opensource.org/licenses/MIT",
+              "description": "Zero-dependency interactive storefront modules for B2B case-pack tiered pricing, battery runtime estimation, and regional voltage compatibility."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --surface: #FFFFFF;
+      --ink: #111D18;
+      --muted: #4C5B54;
+      --brand: #0B3B2E;
+      --brand-ink: #F4F6F3;
+      --line: rgba(17, 29, 24, 0.13);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a {
+      color: var(--brand);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover { color: #06241C; text-decoration-thickness: 2px; }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--brand);
+      color: var(--brand-ink);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(244, 246, 243, 0.14);
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    .brand-mark {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+    }
+    .topnav a {
+      color: rgba(244, 246, 243, 0.88);
+      text-decoration: none;
+    }
+    .topnav a:hover { color: #FFFFFF; text-decoration: underline; }
+    .hero {
+      padding: 52px 0 48px;
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(244, 246, 243, 0.72);
+      margin: 0 0 14px;
+    }
+    h1 {
+      font-size: clamp(26px, 4vw, 42px);
+      line-height: 1.18;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      max-width: 820px;
+    }
+    .lead {
+      margin: 0;
+      max-width: 740px;
+      font-size: 17px;
+      color: rgba(244, 246, 243, 0.86);
+    }
+    .lead a { color: #FFFFFF; }
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .meta-cell {
+      background: var(--surface);
+      padding: 18px 20px;
+    }
+    .meta-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .meta-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+    }
+    section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 24px;
+    }
+    .sec-idx {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 22px;
+      line-height: 1.3;
+      margin: 4px 0 0;
+      letter-spacing: -0.01em;
+    }
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      font-size: 17px;
+      line-height: 1.35;
+      margin: 0 0 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    pre {
+      background: #101A16;
+      color: #E7ECE9;
+      padding: 16px 18px;
+      margin: 18px 0 0;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.55;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 620px;
+    }
+    th, td {
+      text-align: left;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: #FAF9F6;
+    }
+    tr:last-child td { border-bottom: none; }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    footer {
+      padding: 36px 0 52px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .foot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px 24px;
+    }
+    @media (max-width: 860px) {
+      .meta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .repo-grid, .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .wrap { padding: 0 16px; }
+      .hero { padding: 36px 0 32px; }
+      .meta-strip { grid-template-columns: 1fr; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand-mark" href="https://www.weswoo.com/en/">WESWOO ENGINEERING</a>
+        <nav class="topnav" aria-label="Primary">
+          <a href="https://www.weswoo.com/en/">English Website</a>
+          <a href="https://www.weswoo.com/en/case-studies/">Case Studies</a>
+          <a href="https://www.shopify.com/partners/directory/partner/10395">Shopify Directory #10395</a>
+          <a href="https://github.com/weswoohk">GitHub (@weswoohk)</a>
+          <a href="/llms.txt">llms.txt</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <p class="eyebrow">Official Open-Source Documentation · Xiximu (Shenzhen) Technology Co., Ltd.</p>
+        <h1>Shopify Plus, B2B Wholesale, Headless &amp; GEO Engineering Reference</h1>
+        <p class="lead">
+          Production worksheets, zero-dependency Shopify Liquid UX guardrails, and technical SEO/GEO diagnostic tools maintained by
+          <a href="https://www.weswoo.com/en/">WESWOO</a>, an official Shopify Premier Partner team in Shenzhen and Hong Kong.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="meta-strip">
+      <div class="meta-cell">
+        <div class="meta-label">Official Credential</div>
+        <div class="meta-val"><a href="https://www.shopify.com/partners/directory/partner/10395">Shopify Partner #10395</a></div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Core Stack</div>
+        <div class="meta-val">Online Store 2.0 · B2B · Hydrogen</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">AI &amp; Search Endpoints</div>
+        <div class="meta-val"><a href="/llms.txt">/llms.txt</a> · <a href="/llms-full.txt">/llms-full.txt</a></div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Authoritative Site</div>
+        <div class="meta-val"><a href="https://www.weswoo.com/en/">weswoo.com/en/</a></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="repositories">
+      <div class="sec-head">
+        <div>
+          <div class="sec-idx">01 / Open-Source Packages &amp; Workbooks</div>
+          <h2>MIT-Licensed Shopify Engineering Repositories</h2>
+        </div>
+      </div>
+      <div class="repo-grid">
+        <article class="card">
+          <div>
+            <div class="card-tag">CLI · Node.js 18+ · RFC 9309</div>
+            <h3>@weswoo/shopify-geo-check</h3>
+            <p>Zero-dependency auditor checking Shopify storefronts for OAI-SearchBot, PerplexityBot, Googlebot, JSON-LD Product/Offer completeness, crawlable HTML spec density, and uniform sitemap lastmod traps.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/weswoohk/shopify-geo-readiness-checklist">GitHub Repo</a>
+            <a href="https://www.weswoo.com/en/shopify-geo/">Shopify GEO Architecture</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">108 .xlsx Workbooks · Liquid · GraphQL</div>
+            <h3>Shopify Plus B2B Worksheets</h3>
+            <p>108 bilingual Excel formula workbooks across 54 storefront teardowns, 40 B2B catalog/MOQ calculators, OS 2.0 Metaobject spec guardrails, and read-only Admin GraphQL inventory checks.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/weswoohk/shopify-plus-b2b-worksheets">GitHub Repo</a>
+            <a href="https://www.weswoo.com/en/shopify-b2b/">Shopify B2B Systems</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Zero-Dependency UI · Vanilla JS &amp; CSS</div>
+            <h3>Storefront UI Guardrails</h3>
+            <p>Standalone storefront interaction modules for B2B case-pack tiered pricing, portable power runtime estimation, regional 120V/230V plug guards, and apparel GSM/inseam selectors.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/weswoohk/shopify-storefront-ui-patterns">GitHub Repo</a>
+            <a href="https://www.weswoo.com/en/guides/design/">Storefront UX Guides</a>
+          </div>
+        </article>
+      </div>
+
+      <pre><code># Run a live GEO &amp; structured-data readiness check against any Shopify storefront:
+git clone https://github.com/weswoohk/shopify-geo-readiness-checklist.git
+cd shopify-geo-readiness-checklist &amp;&amp; node ./bin/shopify-geo-check.mjs https://www.weswoo.com/en/</code></pre>
+    </section>
+
+    <section id="architecture">
+      <div class="sec-head">
+        <div>
+          <div class="sec-idx">02 / Architecture Reference</div>
+          <h2>Shopify &amp; Shopify Plus Implementation Domains</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Practice Area</th>
+              <th>Technical Scope &amp; Deliverables</th>
+              <th>Canonical Documentation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Shopify Plus &amp; Store Migration</strong></td>
+              <td>SFCC, Magento, WooCommerce, and custom stack migrations preserving URL canonicals, multi-market hreflang, historical orders, and checkout extensibility.</td>
+              <td><a href="https://www.weswoo.com/en/shopify-plus/">weswoo.com/en/shopify-plus/</a><br><a href="https://www.weswoo.com/en/guides/migration/">Migration Playbooks</a></td>
+            </tr>
+            <tr>
+              <td><strong>B2B Wholesale &amp; ERP Sync</strong></td>
+              <td>Shopify Plus Company profiles, location-specific price lists, MOQ/case-pack enforcement, net payment terms, and read/write ERP &amp; OMS GraphQL pipelines.</td>
+              <td><a href="https://www.weswoo.com/en/shopify-b2b/">weswoo.com/en/shopify-b2b/</a><br><a href="https://www.weswoo.com/en/integration/">ERP &amp; CRM Integrations</a></td>
+            </tr>
+            <tr>
+              <td><strong>Custom OS 2.0 &amp; Hydrogen Headless</strong></td>
+              <td>Brand-led storefront design systems, Core Web Vitals optimization, Metaobject-driven comparison calculators, and Oxygen/Next.js headless architectures.</td>
+              <td><a href="https://www.weswoo.com/en/shopify-headless/">weswoo.com/en/shopify-headless/</a><br><a href="https://www.weswoo.com/en/guides/design/">Design &amp; Product UX</a></td>
+            </tr>
+            <tr>
+              <td><strong>Technical SEO &amp; GEO Readiness</strong></td>
+              <td>Crawlable HTML specification tables, @graph Product/Offer/Organization JSON-LD, AI crawler policy governance (OAI-SearchBot, PerplexityBot), and llms.txt indexing.</td>
+              <td><a href="https://www.weswoo.com/en/shopify-geo/">weswoo.com/en/shopify-geo/</a><br><a href="https://www.weswoo.com/llms.txt">weswoo.com/llms.txt</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="teardowns">
+      <div class="sec-head">
+        <div>
+          <div class="sec-idx">03 / Case Studies &amp; Engineering Teardowns</div>
+          <h2>Verified Storefront Builds &amp; UX Research</h2>
+        </div>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <div>
+            <div class="card-tag">Enterprise Case Studies · DTC &amp; B2B</div>
+            <h3>Selected Public Storefront Projects</h3>
+            <p>Documented Shopify and Shopify Plus engagements across consumer electronics, robotics, smart home, and outdoor hardware brands including Shokz, Roborock, Segway Navimow, SALIGIA, and OISIZ.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://www.weswoo.com/en/case-studies/">All Case Studies</a>
+            <a href="https://www.weswoo.com/en/case-studies/shokz/">Shokz Case Study</a>
+            <a href="https://www.weswoo.com/en/about-us/">About WESWOO</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Storefront Teardown · Liquid &amp; Vanilla JS</div>
+            <h3>High-Ticket Shopify Spec Comparison UX</h3>
+            <p>How sticky product headers, highlight-differences toggles, and Metaobject-backed HTML specification tables reduce bounce on complex $2,000–$6,000 hardware PDPs while keeping specs machine-readable.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://www.weswoo.com/awol-vision-shopify-projector-comparison-calculator-ux/">Full Teardown on WESWOO</a>
+            <a href="https://weswoo.substack.com/p/shopify-spec-comparison-diff-toggle">Substack Engineering Note</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>WESWOO (西西木)</strong> · Xiximu (Shenzhen) Technology Co., Ltd. · Shenzhen &amp; Hong Kong · <a href="mailto:business@weswoo.com">business@weswoo.com</a>
+      </div>
+      <div>
+        <a href="https://www.weswoo.com/en/">Website</a> ·
+        <a href="https://www.shopify.com/partners/directory/partner/10395">Shopify Directory</a> ·
+        <a href="https://www.linkedin.com/company/weswoo/">LinkedIn</a> ·
+        <a href="https://weswoo.substack.com/">Substack</a> ·
+        <a href="/llms.txt">llms.txt</a> ·
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
