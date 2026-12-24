@@ -26,3 +26,4 @@
 - [Shokz Multi-Market Shopify Case Study](https://www.weswoo.com/en/case-studies/shokz/)
 - [High-Ticket Shopify Spec Comparison & Diff Toggle Teardown](https://www.weswoo.com/awol-vision-shopify-projector-comparison-calculator-ux/)
 - [WESWOO Substack Engineering Column](https://weswoo.substack.com/)
+- [75,000+ Customers & 4.8-Star Leader Custom Neon: Live Sign Quoting & Backboard Clearance on Shopify](https://www.weswoo.com/en/custom-neon-shopify-live-sign-builder-pricing-ux/)
