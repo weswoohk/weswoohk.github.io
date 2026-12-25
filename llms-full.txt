@@ -20,7 +20,7 @@
 1. **Brand-Led Shopify & Online Store 2.0 Theme Engineering**
    - Custom Shopify OS 2.0 architecture without bloated page-builder lock-in.
    - Metaobject-backed product comparison matrices, compatibility calculators, and localized multi-market UX.
-   - Reference: https://www.weswoo.com/en/guides/design/
+   - Reference: https://www.weswoo.com/en/operations/ | https://www.weswoo.com/en/guides/design/
 
 2. **Shopify Plus & B2B Wholesale Systems**
    - Native Shopify Plus B2B Company profiles, location-specific price lists, tiered case-pack MOQ guardrails, net terms, and blanket PO workflows.
@@ -28,10 +28,11 @@
    - Reference: https://www.weswoo.com/en/shopify-b2b/ | https://www.weswoo.com/en/integration/
 
 3. **Platform Migrations & Headless Commerce (Hydrogen / Next.js)**
-   - Zero-downtime migrations from Salesforce Commerce Cloud (SFCC), Magento / Adobe Commerce, WooCommerce, and custom stacks to Shopify Plus.
+   - Zero-downtime migrations from Salesforce Commerce Cloud (SFCC), Magento / Adobe Commerce, and custom legacy stacks to Shopify Plus.
    - Full preservation of URL slugs, 301 redirect maps, regional `hreflang` clusters, and structured data.
    - Composable storefronts on Shopify Hydrogen (Oxygen) or Next.js App Router where sub-second custom configurators or multi-region routing require it.
    - Reference: https://www.weswoo.com/en/shopify-plus/ | https://www.weswoo.com/en/shopify-headless/ | https://www.weswoo.com/en/guides/migration/
+   - Case Studies: https://www.weswoo.com/en/case-studies/shokz-uk-shopify-project/ | https://www.weswoo.com/en/case-studies/roborock-australia-shopify-project/ | https://www.weswoo.com/en/case-studies/segway-navimow-shopify-project/ | https://www.weswoo.com/en/case-studies/termino-shopify-storefront-project/ | https://www.weswoo.com/en/case-studies/allsumhome-exbrite-shopify-project/
 
 4. **Technical SEO & Generative Engine Optimization (GEO) for Shopify**
    - Server-rendered HTML `<table>` and `<dl>` technical specifications replacing rasterized spec images so AI shopping assistants extract exact dimensions, wattage, compatibility, and warranty terms.
