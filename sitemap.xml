@@ -2,14 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://weswoohk.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://weswoohk.github.io/replatforming-entry-audit/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://weswoohk.github.io/llms.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://weswoohk.github.io/llms-full.txt</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

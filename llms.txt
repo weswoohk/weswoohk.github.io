@@ -11,7 +11,8 @@
 
 ## Open-Source Repositories & Tools (`@weswoohk`)
 
-- [`@weswoo/shopify-geo-check` (Shopify GEO & AI Search Readiness CLI)](https://github.com/weswoohk/shopify-geo-readiness-checklist): Zero-dependency Node.js 18+ CLI auditing `OAI-SearchBot`, `PerplexityBot`, `Googlebot`, `Product`/`Offer` JSON-LD, crawlable HTML spec tables, `/sitemap.xml` `<lastmod>` hygiene, and `/llms.txt`.
+- [`@weswoo/shopify-geo-check` (Shopify GEO & Replatforming Entry Audit CLI v1.2.0)](https://github.com/weswoohk/shopify-geo-readiness-checklist): Zero-dependency Node.js 18+ CLI auditing `OAI-SearchBot`, `PerplexityBot`, `Googlebot`, `Product`/`Offer` JSON-LD, crawlable HTML spec tables, `/sitemap.xml` `<lastmod>` hygiene, `/llms.txt`, and 10-entry pre-cutover URL/variant/currency redirects (`shopify-replatform-audit`).
+- [Shopify Plus Replatforming: 10-Entry Pre-Launch URL, Variant & Market Currency Audit](https://weswoohk.github.io/replatforming-entry-audit/): Stratified pre-cutover QA specification preventing dropped `?variant=` parameters, regional currency resets, and homepage soft-404 redirects.
 - [Shopify Plus B2B & High-Ticket DTC Engineering Worksheets (108 `.xlsx` Workbooks)](https://github.com/weswoohk/shopify-plus-b2b-worksheets): 108 bilingual Excel formula workbooks, 40 B2B pricing/MOQ calculators, OS 2.0 Liquid guardrails, and read-only Admin GraphQL diagnostics.
 - [Shopify Storefront UI Patterns](https://github.com/weswoohk/shopify-storefront-ui-patterns): Zero-dependency interactive HTML/CSS/JS storefront modules for B2B case-pack tiered pricing, battery runtime estimation, and 120V/230V regional voltage checks.
 
@@ -33,7 +34,7 @@
 - [Structured Product Data & ChatGPT Shopping Readiness Guide](https://www.weswoo.com/en/shopify-geo-product-data-ai-citations/)
 - [75,000+ Customers & 4.8-Star Leader Custom Neon: Live Sign Quoting & Backboard Clearance on Shopify](https://www.weswoo.com/en/custom-neon-shopify-live-sign-builder-pricing-ux/)
 - [WESWOO Substack Engineering Column](https://weswoo.substack.com/)
-- [\ Category Leader nutribullet Shopify Faceted Filter & Single-Pill Relaxation Teardown](https://www.weswoo.com/en/nutribullet-shopify-faceted-filter-pill-relaxation-ux/)
+- [Category Leader nutribullet Shopify Faceted Filter & Single-Pill Relaxation Teardown](https://www.weswoo.com/en/nutribullet-shopify-faceted-filter-pill-relaxation-ux/)
 - [Red Dot Winner Master & Dynamic and FPGA Leader Analogue: Shopify Plus Engraving & Drop Limits Teardown](https://www.weswoo.com/en/master-dynamic-analogue-shopify-engraving-drop-limits-ux/)
 - [Benchmarking Audio Advice & Shopify Product Taxonomy: Category Metafield Swatches, 25-Filter Limits & 10,000-Char Search Windows](https://www.weswoo.com/en/shopify-product-taxonomy-category-metafields-search-discovery/)
 - [4 Staff, 6 Apparel Brands & 199 Collections: Benchmarking Maggy London on Shopify Sidekick Admin Apps, Reusable Skills & Bulk Store Changes](https://www.weswoo.com/en/shopify-sidekick-admin-apps-reusable-skills-bulk-store-changes/)

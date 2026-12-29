@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Plus Replatforming: 10-Entry Pre-Launch URL, Variant &amp; Currency Audit — WESWOO</title>
+  <meta name="description" content="Open-source 10-entry pre-cutover verification specification and Node.js CLI for enterprise migrations to Shopify Plus, preserving ad variant selection, Market currencies, and SEO equity.">
+  <link rel="canonical" href="https://weswoohk.github.io/replatforming-entry-audit/">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/weswoo-avatar-512.png">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://weswoohk.github.io/llms.txt">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Shopify Plus Replatforming: 10-Entry Pre-Launch URL, Variant &amp; Currency Audit">
+  <meta property="og:description" content="Stratified 10-entry pre-cutover audit table and zero-dependency CLI preventing lost variant parameters, currency resets, and homepage soft-404s during Shopify Plus migrations.">
+  <meta property="og:url" content="https://weswoohk.github.io/replatforming-entry-audit/">
+  <meta property="og:image" content="https://weswoohk.github.io/assets/weswoo-shopify-design-1200x628.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://weswoohk.github.io/assets/weswoo-shopify-design-1200x628.jpg">
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --surface: #FFFFFF;
+      --ink: #111D18;
+      --muted: #4C5B54;
+      --brand: #0B3B2E;
+      --brand-ink: #F4F6F3;
+      --line: rgba(17, 29, 24, 0.13);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a {
+      color: var(--brand);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover { color: #06241C; text-decoration-thickness: 2px; }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--brand);
+      color: var(--brand-ink);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(244, 246, 243, 0.14);
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    .brand-mark {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+    }
+    .topnav a {
+      color: rgba(244, 246, 243, 0.88);
+      text-decoration: none;
+    }
+    .topnav a:hover { color: #FFFFFF; text-decoration: underline; }
+    .hero {
+      padding: 48px 0 44px;
+    }
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(244, 246, 243, 0.72);
+      margin: 0 0 14px;
+    }
+    h1 {
+      font-size: clamp(25px, 3.8vw, 38px);
+      line-height: 1.2;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+      max-width: 820px;
+    }
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      font-size: 16.5px;
+      color: rgba(244, 246, 243, 0.86);
+    }
+    .lead a { color: #FFFFFF; }
+    section {
+      padding: 42px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .sec-idx {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 21px;
+      line-height: 1.3;
+      margin: 4px 0 18px;
+      letter-spacing: -0.01em;
+    }
+    p.prose {
+      max-width: 820px;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 620px;
+    }
+    th, td {
+      text-align: left;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: #FAF9F6;
+    }
+    tr:last-child td { border-bottom: none; }
+    pre {
+      background: #101A16;
+      color: #E7ECE9;
+      padding: 16px 18px;
+      margin: 18px 0 0;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.55;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .card h3 {
+      font-size: 17px;
+      line-height: 1.35;
+      margin: 0 0 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    footer {
+      padding: 36px 0 52px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .foot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px 24px;
+    }
+    @media (max-width: 860px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .wrap { padding: 0 16px; }
+      .hero { padding: 34px 0 30px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand-mark" href="/" style="display:inline-flex;align-items:center;gap:10px;"><img src="/favicon.png" alt="WESWOO" width="24" height="24" style="display:block;"><span>WESWOO ENGINEERING</span></a>
+        <nav class="topnav" aria-label="Primary">
+          <a href="https://www.weswoo.com/en/shopify-plus/">Shopify Plus</a>
+          <a href="https://www.weswoo.com/en/shopify-b2b/">Shopify B2B</a>
+          <a href="https://www.weswoo.com/en/shopify-headless/">Hydrogen Headless</a>
+          <a href="https://www.weswoo.com/en/integration/">ERP Integration</a>
+          <a href="https://www.weswoo.com/en/case-studies/">Case Studies</a>
+          <a href="/llms.txt">llms.txt</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <p class="eyebrow">Replatforming QA Specification · Shopify Plus &amp; Multi-Market Cutover</p>
+        <h1>10-Entry Pre-Launch URL, Variant &amp; Market Currency Audit</h1>
+        <p class="lead">
+          A stratified pre-cutover verification protocol and zero-dependency Node.js 18+ CLI maintained by
+          <a href="https://www.weswoo.com/en/shopify-plus/">WESWOO</a> to catch variant resets, regional currency mismatches, and homepage soft-404 traps before DNS switchover.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="sample-protocol">
+      <div class="sec-idx">01 / Stratified Sign-Off Matrix</div>
+      <h2>Why 10 Stratified Entry URLs Expose Bulk Redirect Defects</h2>
+      <p class="prose">
+        When migrating 5,000 to 50,000 legacy catalog URLs from Magento, SFCC, or custom platforms to Shopify Plus, auditing random product rows misses high-revenue edge cases. Before importing the final redirect CSV, verify a 10-entry sample across four owners: 3 paid acquisition landing URLs, 3 organic search leaders, 2 historical campaign URLs, and 2 discontinued SKU pages.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Entry Class &amp; Owner</th>
+              <th>Expected Destination</th>
+              <th>Pre-Cutover Verification</th>
+              <th>Disposition Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Paid Ad Landing URLs (3)</strong><br>Paid Growth</td>
+              <td>Target regional Shopify Market, exact product, and preselected option</td>
+              <td>Single-hop 301, active currency (Offer.priceCurrency), preserved ?variant= ID, UTM params, and promo eligibility</td>
+              <td>Hold cutover if color/size resets to default variant or price flips to base store currency</td>
+            </tr>
+            <tr>
+              <td><strong>Organic Search Leaders (3)</strong><br>Technical SEO</td>
+              <td>Semantically matching product, collection, or buying guide</td>
+              <td>Single-hop 301 to HTTP 200, self-referencing canonical, zero noindex tags, crawlable HTML specs &amp; Product JSON-LD</td>
+              <td>Remap any rule landing on root / or an empty collection to prevent Google soft-404 demotion</td>
+            </tr>
+            <tr>
+              <td><strong>Historical Campaigns (2)</strong><br>Merchandising</td>
+              <td>Current evergreen collection or explicit campaign-ended state</td>
+              <td>Confirm expired promo banners are retired and replacement pathways return HTTP 200</td>
+              <td>Correct templates still displaying expired discount copy or broken countdown modules</td>
+            </tr>
+            <tr>
+              <td><strong>Discontinued SKUs (2)</strong><br>Product Team</td>
+              <td>Documented successor model, compatible accessories, or explicit retirement notice</td>
+              <td>Verify backlink-earning legacy hardware URLs retain category context instead of blanket-301ing to /</td>
+              <td>Record explicit retirement rationale where no successor exists; never bulk-dump SKUs onto homepage</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="cli-runner">
+      <div class="sec-idx">02 / Automated CLI Verification</div>
+      <h2>Running shopify-replatform-audit Against Your Staging Cutover CSV</h2>
+      <p class="prose">
+        Included in <a href="https://github.com/weswoohk/shopify-geo-readiness-checklist">@weswoo/shopify-geo-check v1.2.0</a>, the standalone <code>shopify-replatform-audit</code> CLI traces manual redirect hops without external dependencies and exits non-zero whenever a chain exceeds 1 hop, drops a preselected <code>?variant=</code> parameter, mismatches expected Market currency, leaks <code>noindex</code>, or lands on the root homepage.
+      </p>
+      <pre><code>git clone https://github.com/weswoohk/shopify-geo-readiness-checklist.git
+cd shopify-geo-readiness-checklist
+node ./bin/shopify-replatform-audit.mjs --csv ./migration-10-sample.csv</code></pre>
+    </section>
+
+    <section id="references">
+      <div class="sec-idx">03 / Architecture &amp; Case References</div>
+      <h2>Related Enterprise Replatforming &amp; Multi-Market Builds</h2>
+      <div class="two-col">
+        <article class="card">
+          <div>
+            <div class="card-tag">Enterprise Replatforming · Checkout Extensibility</div>
+            <h3>Shopify Plus Migration &amp; Multi-Market Architecture</h3>
+            <p>End-to-end replatforming workflows covering URL mapping, regional Shopify Markets currency/hreflang isolation, customer &amp; order history migration, and custom OS 2.0 storefronts.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://www.weswoo.com/en/shopify-plus/">Shopify Plus agency for enterprise replatforming</a>
+            <a href="https://www.weswoo.com/en/shopify-geo/">Shopify GEO &amp; AI search optimization services</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Public Storefront Case Studies · Hardware &amp; DTC</div>
+            <h3>Regional Storefront &amp; Catalog Architecture in Production</h3>
+            <p>See how regional market routing, structured HTML specification tables, and multi-model comparison workflows operate across global hardware brands on Shopify.</p>
+          </div>
+          <div class="card-links">
+            <a href="https://www.weswoo.com/en/case-studies/shokz-uk-shopify-project/">Shokz UK Project</a>
+            <a href="https://www.weswoo.com/en/case-studies/roborock-australia-shopify-project/">Roborock Australia Project</a>
+            <a href="/">Back to Engineering Hub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>WESWOO (西西木)</strong> · Xiximu (Shenzhen) Technology Co., Ltd. · Shenzhen &amp; Hong Kong · <a href="mailto:business@weswoo.com">business@weswoo.com</a>
+      </div>
+      <div>
+        <a href="https://www.weswoo.com/en/">Website</a> ·
+        <a href="https://www.shopify.com/partners/directory/partner/10395">Shopify Directory</a> ·
+        <a href="https://www.linkedin.com/company/weswoo/">LinkedIn</a> ·
+        <a href="https://weswoo.substack.com/">Substack</a> ·
+        <a href="/llms.txt">llms.txt</a> ·
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
